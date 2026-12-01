@@ -92,6 +92,8 @@ window.MOCKUP_STATUS = {
 window.MOCKUP_STATUS_PUBLISHED = "2026-11-27T10:19:29.000Z";
 /* Developer builds, { mockup file: { url, status } }; status now the site is live (20 Nov 2026): "live" | "live-members" | "to-confirm" | "staging" ("pending-review" | "reviewed" | "approved" are the older staging states) */
 window.MOCKUP_DEV = {
+  "public-forgot-password.html": {"url":"https://smesouthafrica.co.za/sign-in/?action=forgot_password","status":"live"},
+  "public-premium-checkout.html": {"url":"https://smesouthafrica.co.za/register/paid-membership/","status":"live"},
   "public-home.html": {"url":"https://smesastg.wpengine.com/","status":"to-confirm"},
   "public-articles.html": {"url":"https://smesastg.wpengine.com/sme-articles/","status":"live-members"},
   "public-article-categories.html": {"url":"https://smesastg.wpengine.com/article-categories/","status":"live"},
@@ -151,10 +153,10 @@ window.MOCKUP_DEV = {
   "event-speakers.html": {"url":"https://smesastg.wpengine.com/speakers/","status":"to-confirm"},
   "public-glossary.html": {"url":"https://smesastg.wpengine.com/glossary/","status":"live-members"},
   "public-glossary-categories.html": {"url":"https://smesastg.wpengine.com/glossary-categories/","status":"live-members"},
-  "public-glossary-category.html": {"url":"https://smesastg.wpengine.com/glossary-categories/glossary-category-one/","status":"staging"},
+  "public-glossary-category.html": {"url":"https://smesastg.wpengine.com/glossary-categories/glossary-category-one/","status":"live"},
   "public-glossary-term.html": {"url":"https://smesastg.wpengine.com/glossary/administrative-law/","status":"live-members"},
-  "newsletter.html": {"url":"https://smesastg.wpengine.com/newsletters/","status":"staging"},
-  "newsletter-issue.html": {"url":"https://smesastg.wpengine.com/newsletters/back-from-the-long-weekend-heres-what-you-missed/","status":"staging"},
+  "newsletter.html": {"url":"https://smesastg.wpengine.com/newsletters/","status":"live"},
+  "newsletter-issue.html": {"url":"https://smesastg.wpengine.com/newsletters/back-from-the-long-weekend-heres-what-you-missed/","status":"live"},
   "podcast.html": {"url":"https://smesouthafrica.co.za/podcast/","status":"live"},
   "public-podcast-episode.html": {"url":"","status":"live-members"},
   "public-help.html": {"url":"https://smesastg.wpengine.com/help/","status":"live-members"},
