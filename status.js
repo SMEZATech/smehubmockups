@@ -151,7 +151,7 @@ window.MOCKUP_DEV = {
   "event-single-in-person.html": {"url":"https://smesastg.wpengine.com/events/funding-summit-2026/","status":"live-members"},
   "event-single-online.html": {"url":"https://smesastg.wpengine.com/events/how-to-scale-a-business-with-minimal-capital-investment/","status":"live-members"},
   "event-speaker.html": {"url":"https://smesastg.wpengine.com/speakers/jameel-khan/","status":"to-confirm"},
-  "event-speakers.html": {"url":"https://smesastg.wpengine.com/speakers/","status":"to-confirm"},
+  "event-speakers.html": {"url":"https://smesastg.wpengine.com/speakers/","status":"live"},
   "public-glossary.html": {"url":"https://smesastg.wpengine.com/glossary/","status":"live-members"},
   "public-glossary-categories.html": {"url":"https://smesastg.wpengine.com/glossary-categories/","status":"live-members"},
   "public-glossary-category.html": {"url":"https://smesastg.wpengine.com/glossary-categories/glossary-category-one/","status":"live"},
