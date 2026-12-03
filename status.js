@@ -94,6 +94,7 @@ window.MOCKUP_STATUS_PUBLISHED = "2026-11-27T10:19:29.000Z";
 window.MOCKUP_DEV = {
   "public-forgot-password.html": {"url":"https://smesouthafrica.co.za/sign-in/?action=forgot_password","status":"live"},
   "public-premium-checkout.html": {"url":"https://smesouthafrica.co.za/register/paid-membership/","status":"live"},
+  "public-tag.html": {"url":"https://smesouthafrica.co.za/tag/absa/","status":"live"},
   "public-home.html": {"url":"https://smesastg.wpengine.com/","status":"to-confirm"},
   "public-articles.html": {"url":"https://smesastg.wpengine.com/sme-articles/","status":"live-members"},
   "public-article-categories.html": {"url":"https://smesastg.wpengine.com/article-categories/","status":"live"},
@@ -166,7 +167,7 @@ window.MOCKUP_DEV = {
   "public-support-detailed-ticket.html": {"url":"https://smesastg.wpengine.com/tickets/#/ticket/create","status":"live"},
   "public-search.html": {"url":"https://smesastg.wpengine.com/search/","status":"live"},
   "public-404.html": {"url":"https://smesastg.wpengine.com/404","status":"live-members"},
-  "public-unauthorized.html": {"url":"https://smesastg.wpengine.com/unauthorized/","status":"to-confirm"}
+  "public-unauthorized.html": {"url":"https://smesastg.wpengine.com/unauthorized/","status":"live"}
 };
 /* Group overrides, { mockup file: "Group name" }; overrides default NAV grouping in index.html */
 window.MOCKUP_GROUPS = {
