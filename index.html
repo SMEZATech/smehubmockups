@@ -761,7 +761,7 @@
     const passes = fdef[2];
 
     function rowHtml(it, sec){
-      const st = stateOf(it.file), m = SM[st], n = noteCounts[it.file] || 0;
+      const st = stateOf(it.file), m = SM[st], n = SHOW_NOTES_PUBLIC ? (noteCounts[it.file] || 0) : 0;
       const openable = isLive(it.file) || !!DEV[it.file];
       const dot = `<span class="w-2 h-2 rounded-full shrink-0" style="background:${m.c}" title="${m.label}"></span>`;
       if(!openable){
