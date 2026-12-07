@@ -235,7 +235,7 @@
           <button onclick="setViewAs('member')"  id="va-member"  class="vp-btn px-3 h-8 rounded-full text-xs font-bold">Member</button>
         </div>
         <div id="devBar" class="hidden items-center gap-2"></div>
-        <button onclick="openCurrentNotes()" class="hidden sm:inline-flex items-center gap-1.5 px-3 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-[#121A21] text-xs font-bold transition" title="Review notes for this mockup"><i data-lucide="message-square-text" class="w-4 h-4"></i><span id="topNotesLbl">Notes</span></button>
+        <button id="topNotesBtn" onclick="openCurrentNotes()" class="hidden sm:inline-flex items-center gap-1.5 px-3 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-[#121A21] text-xs font-bold transition" title="Review notes for this mockup"><i data-lucide="message-square-text" class="w-4 h-4"></i><span id="topNotesLbl">Notes</span></button>
         <button onclick="reloadFrame()" class="w-9 h-9 grid place-items-center rounded-full hover:bg-slate-100 text-slate-600" title="Reload"><i data-lucide="rotate-cw" class="w-4 h-4"></i></button>
         <a id="openTab" href="public-home.html" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 h-9 rounded-full bg-[#DC183C] hover:bg-[#B0142F] text-white text-sm font-bold transition"><i data-lucide="external-link" class="w-4 h-4"></i><span class="hidden sm:inline">Open standalone</span></a>
       </div>
@@ -363,6 +363,7 @@
 
   // ---- Pills on nav items ----
   function refreshPills(){
+    if(!SHOW_NOTES_PUBLIC) return;
     const counts = Feedback.countSharedByFile();
     document.querySelectorAll('.nav-item').forEach(btn=>{
       const file = btn.dataset.file || btn.dataset.devfile;
@@ -391,6 +392,11 @@
   const STATUS = window.MOCKUP_STATUS || {};
   const DEV = window.MOCKUP_DEV || {};
   const GROUP_OVERRIDES = window.MOCKUP_GROUPS || {};
+  // Review notes are internal (Tshepho/team only) — hide the Notes button, per-item note pills, and
+  // section note-count badges from the published hub for now. Flip back to true to restore; nothing
+  // else about the notes feature is removed.
+  const SHOW_NOTES_PUBLIC = false;
+  if(!SHOW_NOTES_PUBLIC){ const tnb = document.getElementById('topNotesBtn'); if(tnb) tnb.classList.add('hidden'); }
   // Modules Joel has already built herself: shown as "Built" so the developer does not pick them up.
   // Built in-house (built-local.js): live, not for the developer to build or change.
   const BUILT = window.MOCKUP_BUILT_LOCAL || [];
@@ -783,7 +789,7 @@
       const filtering = activeFilter !== 'all';
       const open = filtering ? true : getSecState(sec.group, sec.group === currentSection);
       const readyN = sec.items.filter(it => stateOf(it.file) === 'ready').length;
-      const notesN = sec.items.reduce((a, it) => a + (noteCounts[it.file] ? 1 : 0), 0);
+      const notesN = SHOW_NOTES_PUBLIC ? sec.items.reduce((a, it) => a + (noteCounts[it.file] ? 1 : 0), 0) : 0;
       html += `<details class="nav-sec rounded-lg border border-white/5" data-group="${sec.group}" ${open ? 'open' : ''}>
         <summary class="flex items-center gap-2 px-3 py-2.5 rounded-lg">
           <i data-lucide="chevron-right" class="chev w-3.5 h-3.5 text-white/40 shrink-0"></i>
